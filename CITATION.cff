@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived release and the paper."
+title: "RefHum-42: Lifecycle Service Cost Model for Industrial Humanoid Robot Fleets"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/NikhilNitrkl89/refhum42-lcosv"
+authors:
+  - family-names: Kumar
+    given-names: Nikhil
+    affiliation: Independent Researcher
+keywords:
+  - humanoid robots
+  - fleet maintenance
+  - levelized cost of service
+  - condition-based maintenance
+  - spare parts

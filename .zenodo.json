@@ -1,0 +1,8 @@
+{
+  "title": "RefHum-42: Lifecycle Service Cost Model for Industrial Humanoid Robot Fleets",
+  "description": "Code and data for the paper 'Techno-Commercial Lifecycle Service Cost Modeling for Industrial Humanoid Robot Fleets'. Reference humanoid architecture, renewal-reward PM optimization, fleet Monte Carlo simulator, deterministic renewal-equation solver, probabilistic sensitivity analysis, and figure scripts.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [{"name": "Kumar, Nikhil", "affiliation": "Independent Researcher"}],
+  "keywords": ["humanoid robots", "fleet maintenance", "levelized cost of service", "condition-based maintenance", "spare parts", "total cost of ownership"]
+}
